@@ -1,0 +1,46 @@
+[
+    {
+        "fechaInicio": "2024-06-01",
+        "fechaFin": "2024-06-05",
+        "vehiculo": {
+            "tarjetaPropiedad": "TP001",
+            "numSillas": 5,
+            "numPuertas": 4,
+            "kilometraje": 20000,
+            "transmision": "Automática",
+            "color": "Rojo",
+            "placa": "ABC123",
+            "marca": "Mazda",
+            "modelo": "CX-5",
+            "precioDiario": 180000,
+            "tipo": "SUV",
+            "ciudad": "Bogotá",
+            "pais": "Colombia",
+            "categoria": "Lujo",
+            "disponible": false,
+            "arrendadoPor": null
+        },
+        "cliente": {
+            "esPreferencial": false,
+            "estadoEvaluacion": "Aprobado",
+            "nombreCuenta": "r1",
+            "contrasena": "01",
+            "nombre": "roy",
+            "apellido": "barreras",
+            "edad": 0,
+            "correo": "farru@gmail.com",
+            "tipoIdentificacion": "CC",
+            "numeroIdentificacion": "986623",
+            "rol": "cliente",
+            "licenciaConduccion": null
+        },
+        "tipoSeguro": "Todo Riesgo",
+        "costoSeguro": 500000,
+        "serviciosAdicionales": ["Silla para bebé", "Tanque lleno"],
+        "costoServicios": 30000,
+        "oficinaRecogida": "Sede Centro",
+        "oficinaEntrega": "Sede Aeropuerto",
+        "estadoTanque": "lleno/lleno",
+        "pago": null
+    }
+    ]

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.sistemarentcar.controladores.EvaluarClienteController">
+
+    <TextField fx:id="txtEdad" promptText="Edad"/>
+    <TextField fx:id="txtLicencia" promptText="Licencia de conducción"/>
+    <Button text="Evaluar Cliente" onAction="#btnEvaluarOnAction"/>
+    <Label fx:id="lblResultado"/>
+</VBox>

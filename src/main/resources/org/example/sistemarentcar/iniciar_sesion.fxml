@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.sistemarentcar.controladores.IniciarSesionController"
+            prefHeight="200.0" prefWidth="350.0">
+    <children>
+        <Label layoutX="30" layoutY="30" text="Usuario:"/>
+        <TextField fx:id="tf_usuario" layoutX="110" layoutY="25" prefWidth="200"/>
+
+        <Label layoutX="30" layoutY="70" text="Contraseña:"/>
+        <PasswordField fx:id="tf_contrasena" layoutX="110" layoutY="65" prefWidth="200"/>
+
+        <Button fx:id="btn_iniciar" layoutX="110" layoutY="110" text="Iniciar Sesión" onAction="#iniciarSesion"/>
+        <Label fx:id="lbl_estado" layoutX="110" layoutY="150" text=""/>
+    </children>
+</AnchorPane>

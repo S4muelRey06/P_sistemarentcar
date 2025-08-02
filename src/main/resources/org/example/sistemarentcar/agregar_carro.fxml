@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.sistemarentcar.controladores.AgregarCarroController"
+            prefWidth="400.0" prefHeight="450.0">
+
+    <children>
+        <VBox alignment="CENTER" spacing="10.0" layoutX="50.0" layoutY="30.0">
+            <Label text="Agregar Vehículo" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+            <TextField fx:id="tfMarca" promptText="Marca" />
+            <TextField fx:id="tfModelo" promptText="Modelo" />
+            <TextField fx:id="tfAnio" promptText="Año" />
+            <TextField fx:id="tfPlaca" promptText="Placa" />
+            <TextField fx:id="tfColor" promptText="Color" />
+            <TextField fx:id="tfPrecio" promptText="Precio por Día" />
+            <ComboBox fx:id="cbEstado" promptText="Estado del Vehículo" />
+            <Button text="Guardar Vehículo" onAction="#guardarVehiculo" />
+        </VBox>
+    </children>
+</AnchorPane>

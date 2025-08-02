@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.example.sistemarentcar.controladores.MenuController" prefWidth="300" prefHeight="200">
+    <children>
+        <VBox alignment="CENTER" spacing="20.0" layoutX="75.0" layoutY="50.0">
+            <children>
+                <Button text="Iniciar sesión" onAction="#abrirLogin" prefWidth="150"/>
+                <Button text="Registrar cliente" onAction="#abrirRegistro" prefWidth="150"/>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.text.Text?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.sistemarentcar.controladores.RegistrarPagoController">
+
+    <Text fx:id="txtContratoInfo"/>
+    <TextField fx:id="txtMonto" promptText="Monto"/>
+    <TextField fx:id="txtTipoTarjeta" promptText="Tipo Tarjeta"/>
+    <TextField fx:id="txtFranquicia" promptText="Franquicia"/>
+    <TextField fx:id="txtNumeroTarjeta" promptText="Número Tarjeta"/>
+    <TextField fx:id="txtNombreTarjeta" promptText="Nombre en Tarjeta"/>
+    <TextField fx:id="txtMes" promptText="Mes Vencimiento"/>
+    <TextField fx:id="txtAnio" promptText="Año Vencimiento"/>
+    <TextField fx:id="txtCVV" promptText="Código CVV"/>
+    <TextField fx:id="txtCuotas" promptText="Número de Cuotas"/>
+    <DatePicker fx:id="datePago"/>
+    <Button text="Registrar Pago" onAction="#registrarPago"/>
+    <Label fx:id="lblResultado"/>
+</VBox>

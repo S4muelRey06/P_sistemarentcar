@@ -1,0 +1,272 @@
+[
+    {
+        "marca": "Honda",
+        "modelo": "2021",
+        "placa": "EZX263",
+        "color": "Negro",
+        "precio": 96272,
+        "ciudad": "Barranquilla",
+        "capacidadPasajeros": 3
+    },
+    {
+        "marca": "Chevrolet",
+        "modelo": "2019",
+        "placa": "QXL793",
+        "color": "Rojo",
+        "precio": 71322,
+        "ciudad": "Bogot\u00e1",
+        "capacidadPasajeros": 6
+    },
+    {
+        "marca": "Honda",
+        "modelo": "2021",
+        "placa": "DIS150",
+        "color": "Amarillo",
+        "precio": 127728,
+        "ciudad": "Medell\u00edn",
+        "capacidadPasajeros": 3
+    },
+    {
+        "marca": "Volkswagen",
+        "modelo": "2018",
+        "placa": "EKA708",
+        "color": "Verde",
+        "precio": 145375,
+        "ciudad": "Medell\u00edn",
+        "capacidadPasajeros": 7
+    },
+    {
+        "marca": "Toyota",
+        "modelo": "2015",
+        "placa": "FAC686",
+        "color": "Gris",
+        "precio": 145407,
+        "ciudad": "Cali",
+        "capacidadPasajeros": 7
+    },
+    {
+        "marca": "Chevrolet",
+        "modelo": "2018",
+        "placa": "QMI714",
+        "color": "Plateado",
+        "precio": 110682,
+        "ciudad": "Medell\u00edn",
+        "capacidadPasajeros": 3
+    },
+    {
+        "marca": "Ford",
+        "modelo": "2022",
+        "placa": "WWS688",
+        "color": "Blanco",
+        "precio": 103823,
+        "ciudad": "Barranquilla",
+        "capacidadPasajeros": 4
+    },
+    {
+        "marca": "Honda",
+        "modelo": "2018",
+        "placa": "HDT451",
+        "color": "Plateado",
+        "precio": 115303,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 5
+    },
+    {
+        "marca": "Volkswagen",
+        "modelo": "2020",
+        "placa": "DYT230",
+        "color": "Plateado",
+        "precio": 61130,
+        "ciudad": "Bogot\u00e1",
+        "capacidadPasajeros": 2
+    },
+    {
+        "marca": "Toyota",
+        "modelo": "2018",
+        "placa": "QWT226",
+        "color": "Gris",
+        "precio": 119080,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 2
+    },
+    {
+        "marca": "Hyundai",
+        "modelo": "2020",
+        "placa": "OAJ722",
+        "color": "Azul",
+        "precio": 124615,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 4
+    },
+    {
+        "marca": "Renault",
+        "modelo": "2015",
+        "placa": "JLX519",
+        "color": "Plateado",
+        "precio": 79807,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 7
+    },
+    {
+        "marca": "Chevrolet",
+        "modelo": "2018",
+        "placa": "VSX737",
+        "color": "Verde",
+        "precio": 73428,
+        "ciudad": "Medell\u00edn",
+        "capacidadPasajeros": 7
+    },
+    {
+        "marca": "Nissan",
+        "modelo": "2019",
+        "placa": "MLD193",
+        "color": "Amarillo",
+        "precio": 137352,
+        "ciudad": "Barranquilla",
+        "capacidadPasajeros": 2
+    },
+    {
+        "marca": "Mazda",
+        "modelo": "2015",
+        "placa": "GYX220",
+        "color": "Blanco",
+        "precio": 143788,
+        "ciudad": "Cali",
+        "capacidadPasajeros": 2
+    },
+    {
+        "marca": "Honda",
+        "modelo": "2018",
+        "placa": "QXC136",
+        "color": "Gris",
+        "precio": 85166,
+        "ciudad": "Bogot\u00e1",
+        "capacidadPasajeros": 2
+    },
+    {
+        "marca": "Kia",
+        "modelo": "2015",
+        "placa": "HVU834",
+        "color": "Blanco",
+        "precio": 98252,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 4
+    },
+    {
+        "marca": "Nissan",
+        "modelo": "2016",
+        "placa": "CCG510",
+        "color": "Rojo",
+        "precio": 132799,
+        "ciudad": "Cali",
+        "capacidadPasajeros": 6
+    },
+    {
+        "marca": "Toyota",
+        "modelo": "2022",
+        "placa": "KFB312",
+        "color": "Rojo",
+        "precio": 67527,
+        "ciudad": "Medell\u00edn",
+        "capacidadPasajeros": 6
+    },
+    {
+        "marca": "Toyota",
+        "modelo": "2023",
+        "placa": "WBA714",
+        "color": "Azul",
+        "precio": 119401,
+        "ciudad": "Barranquilla",
+        "capacidadPasajeros": 5
+    },
+    {
+        "marca": "Honda",
+        "modelo": "2020",
+        "placa": "YMV568",
+        "color": "Plateado",
+        "precio": 135268,
+        "ciudad": "Barranquilla",
+        "capacidadPasajeros": 7
+    },
+    {
+        "marca": "Kia",
+        "modelo": "2021",
+        "placa": "PQG474",
+        "color": "Amarillo",
+        "precio": 83503,
+        "ciudad": "Cali",
+        "capacidadPasajeros": 6
+    },
+    {
+        "marca": "Mazda",
+        "modelo": "2022",
+        "placa": "GIU182",
+        "color": "Negro",
+        "precio": 115874,
+        "ciudad": "Barranquilla",
+        "capacidadPasajeros": 3
+    },
+    {
+        "marca": "Renault",
+        "modelo": "2021",
+        "placa": "UZB648",
+        "color": "Rojo",
+        "precio": 113801,
+        "ciudad": "Bogot\u00e1",
+        "capacidadPasajeros": 7
+    },
+    {
+        "marca": "Chevrolet",
+        "modelo": "2020",
+        "placa": "NVJ330",
+        "color": "Gris",
+        "precio": 136386,
+        "ciudad": "Bogot\u00e1",
+        "capacidadPasajeros": 4
+    },
+    {
+        "marca": "Renault",
+        "modelo": "2016",
+        "placa": "ASZ702",
+        "color": "Amarillo",
+        "precio": 90193,
+        "ciudad": "Bogot\u00e1",
+        "capacidadPasajeros": 5
+    },
+    {
+        "marca": "Toyota",
+        "modelo": "2020",
+        "placa": "GAD524",
+        "color": "Azul",
+        "precio": 86527,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 5
+    },
+    {
+        "marca": "Nissan",
+        "modelo": "2021",
+        "placa": "WKH943",
+        "color": "Rojo",
+        "precio": 134635,
+        "ciudad": "Cali",
+        "capacidadPasajeros": 4
+    },
+    {
+        "marca": "Ford",
+        "modelo": "2018",
+        "placa": "BBZ341",
+        "color": "Verde",
+        "precio": 133375,
+        "ciudad": "Medell\u00edn",
+        "capacidadPasajeros": 6
+    },
+    {
+        "marca": "Renault",
+        "modelo": "2019",
+        "placa": "DQB923",
+        "color": "Blanco",
+        "precio": 120712,
+        "ciudad": "Cartagena",
+        "capacidadPasajeros": 4
+    }
+]

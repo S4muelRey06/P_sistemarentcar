@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="624.0" prefWidth="805.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistemarentcar.controladores.ControllerRealizarContrato">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#ffbc24" height="69.0" stroke="BLACK" strokeType="INSIDE" width="847.0" />
+      <Text layoutX="235.0" layoutY="44.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Creación de Contrato" wrappingWidth="288.86328125">
+         <font>
+            <Font name="Wingdings 2" size="31.0" />
+         </font>
+      </Text>
+      <GridPane layoutX="34.0" layoutY="267.0" prefHeight="137.0" prefWidth="354.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="199.0" minWidth="10.0" prefWidth="108.0" />
+          <ColumnConstraints hgrow="SOMETIMES" maxWidth="328.0" minWidth="10.0" prefWidth="271.0" />
+        </columnConstraints>
+        <rowConstraints>
+            <RowConstraints maxHeight="73.0" minHeight="9.0" prefHeight="27.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="81.0" minHeight="0.0" prefHeight="36.0" vgrow="SOMETIMES" />
+          <RowConstraints maxHeight="86.0" minHeight="0.0" prefHeight="39.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="125.0" minHeight="0.0" prefHeight="45.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Fecha de Inicio" />
+            <DatePicker fx:id="dtFechaInicio" editable="false" prefHeight="25.0" prefWidth="198.0" GridPane.columnIndex="1" />
+            <DatePicker fx:id="dtFechaEntrega" editable="false" prefHeight="25.0" prefWidth="186.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Fecha de entrega" GridPane.rowIndex="2" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Hora de Inicio" GridPane.rowIndex="1" />
+            <TextField fx:id="tfHInicio" editable="false" prefHeight="0.0" prefWidth="213.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Hora de Entrega" GridPane.rowIndex="3" />
+            <TextField fx:id="tfHEntrega" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+         </children>
+      </GridPane>
+      <HBox layoutX="34.0" layoutY="103.0" prefHeight="112.0" prefWidth="315.0">
+         <children>
+            <VBox prefHeight="145.0" prefWidth="137.0" spacing="15.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Marca" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Modelo" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Placa" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Tipo de vehículo" />
+               </children>
+            </VBox>
+            <VBox prefHeight="112.0" prefWidth="145.0" spacing="5.0">
+               <children>
+                  <TextField fx:id="tfMarca" editable="false" prefHeight="25.0" prefWidth="209.0" />
+                  <TextField fx:id="tfModelo" editable="false" />
+                  <TextField fx:id="tfPlaca" editable="false" />
+                  <TextField fx:id="tfTipoVehiculo" editable="false" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <VBox layoutX="26.0" layoutY="471.0" prefHeight="115.0" prefWidth="164.0" spacing="10.0">
+         <children>
+            <CheckBox fx:id="cbConductorAdicional" mnemonicParsing="false" onAction="#onActionSeguroRuedas" text="Conductor Adicional" />
+            <CheckBox fx:id="cbMaletero" mnemonicParsing="false" onAction="#onActionMaletero" text="Maletero" />
+            <CheckBox fx:id="cbSillaBebe" mnemonicParsing="false" onAction="#onActionSillaBebe" text="Silla para bebé" />
+            <CheckBox fx:id="cbGPS" mnemonicParsing="false" onAction="#OnActionGPS" text="Dispositivo GPS" />
+         </children>
+      </VBox>
+      <VBox layoutX="308.0" layoutY="471.0" prefHeight="101.0" prefWidth="141.0" spacing="10.0">
+         <children>
+            <RadioButton fx:id="rbSeguroVidrios" mnemonicParsing="false" onAction="#OnActionSeguroVIdrios" text="Seguro de Vidrios" />
+            <RadioButton fx:id="rbSeguroRuedas" mnemonicParsing="false" onAction="#onActionSeguroRuedas" text="Seguro de Ruedas" />
+            <RadioButton fx:id="rbSeguroTodoRiesgo" mnemonicParsing="false" onAction="#onAction" text="Seguro Todo Riesgo" />
+            <RadioButton fx:id="rbSinSeguro" mnemonicParsing="false" onAction="#onActionSinSeguro" text="Sin Seguro" />
+         </children>
+      </VBox>
+      <Button fx:id="btnRealizarContrato" layoutX="272.0" layoutY="580.0" mnemonicParsing="false" onMousePressed="#onClickRealizarContrato" prefHeight="27.0" prefWidth="202.0" text="Crear Contrato" />
+      <Text fontSmoothingType="LCD" layoutX="339.0" layoutY="457.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Seguros">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fontSmoothingType="LCD" layoutX="34.0" layoutY="457.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Servicios Adicionales">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Text>
+      <HBox layoutX="390.0" layoutY="103.0" prefHeight="112.0" prefWidth="315.0">
+         <children>
+            <VBox prefHeight="145.0" prefWidth="142.0" spacing="15.0">
+               <children>
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Precio por día" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Cantidad de Puertas" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Transmisión" />
+                  <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Kilometraje" />
+               </children>
+            </VBox>
+            <VBox prefHeight="112.0" prefWidth="145.0" spacing="5.0">
+               <children>
+                  <TextField fx:id="tfPrecioPorDia" editable="false" prefHeight="25.0" prefWidth="209.0" />
+                  <TextField fx:id="tfCantidadDePuertas" editable="false" />
+                  <TextField fx:id="tfTransmision" editable="false" />
+                  <TextField fx:id="tfKilometraje" editable="false" />
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+      <GridPane layoutX="410.0" layoutY="266.0" prefHeight="137.0" prefWidth="354.0">
+         <columnConstraints>
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="199.0" minWidth="10.0" prefWidth="110.0" />
+            <ColumnConstraints hgrow="SOMETIMES" maxWidth="328.0" minWidth="10.0" prefWidth="244.0" />
+         </columnConstraints>
+         <rowConstraints>
+            <RowConstraints maxHeight="73.0" minHeight="9.0" prefHeight="27.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="81.0" minHeight="0.0" prefHeight="36.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="86.0" minHeight="0.0" prefHeight="39.0" vgrow="SOMETIMES" />
+            <RowConstraints maxHeight="125.0" minHeight="0.0" prefHeight="45.0" vgrow="SOMETIMES" />
+         </rowConstraints>
+         <children>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Ubicación Origen" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Sede Recogida" GridPane.rowIndex="2" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Ubicación Destino" GridPane.rowIndex="1" />
+            <TextField fx:id="tfUbiDestino" editable="false" prefHeight="25.0" prefWidth="231.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Sede Devolución" GridPane.rowIndex="3" />
+            <TextField fx:id="tfSedeDevolucion" editable="false" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <TextField GridPane.columnIndex="1" />
+            <TextField fx:id="tfUbiOrigen" GridPane.columnIndex="1" />
+            <TextField fx:id="tfSedeRecogida" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+         </children>
+      </GridPane>
+      <Text fontSmoothingType="LCD" layoutX="31.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Información del vehículo">
+         <font>
+            <Font name="System Bold Italic" size="19.0" />
+         </font>
+      </Text>
+      <Text fontSmoothingType="LCD" layoutX="34.0" layoutY="253.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Detalles de la entrega">
+         <font>
+            <Font name="System Bold Italic" size="19.0" />
+         </font>
+      </Text>
+      <Text fontSmoothingType="LCD" layoutX="34.0" layoutY="423.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Detalles del contrato:">
+         <font>
+            <Font name="System Bold Italic" size="19.0" />
+         </font>
+      </Text>
+      <VBox layoutX="566.0" layoutY="471.0" prefHeight="101.0" prefWidth="141.0" spacing="10.0">
+         <children>
+            <RadioButton fx:id="rbTanquelleno" mnemonicParsing="false" onAction="#OnActionTanquelleno" text="Tanque Lleno/lleno" />
+            <RadioButton fx:id="rbTanqueVacio" mnemonicParsing="false" onAction="#onActionTanqueVacio" text="Tanque Lleno/vacío" />
+         </children>
+      </VBox>
+      <Text fontSmoothingType="LCD" layoutX="554.0" layoutY="457.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Entrega del tanque">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

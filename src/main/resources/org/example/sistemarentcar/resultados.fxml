@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistemarentcar.controladores.ControladorResultados">
+   <children>
+      <Text fx:id="labelSeleccionado" fill="#797979" layoutY="236.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vehículo Seleccionado: ..." textAlignment="CENTER" wrappingWidth="600.0" />
+      <VBox layoutX="56.0" layoutY="14.0" prefHeight="200.0" prefWidth="485.0">
+         <children>
+            <ListView fx:id="listaFiltrada" prefHeight="200.0" prefWidth="497.0" />
+         </children>
+      </VBox>
+      <HBox alignment="CENTER" layoutX="200.0" layoutY="264.0" prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <Button fx:id="botonArrendar" contentDisplay="CENTER" mnemonicParsing="false" onAction="#confirmarArrendar" prefHeight="41.0" prefWidth="127.0" text="Arrendar" />
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

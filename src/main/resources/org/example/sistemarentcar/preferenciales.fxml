@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.sistemarentcar.controladores.ControladorPreferenciales">
+    <children>
+        <Text fx:id="labelSeleccionado" fill="#797979" layoutY="236.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Arriendos Totales del cliente: ..." textAlignment="CENTER" wrappingWidth="600.0" />
+        <VBox layoutX="56.0" layoutY="14.0" prefHeight="200.0" prefWidth="485.0">
+            <children>
+                <ListView fx:id="listaClientes" prefHeight="200.0" prefWidth="497.0" />
+            </children>
+        </VBox>
+        <HBox alignment="CENTER" layoutX="200.0" layoutY="264.0" prefHeight="100.0" prefWidth="200.0">
+            <children>
+                <Button fx:id="botonPreferencial" contentDisplay="CENTER" mnemonicParsing="false" onAction="#confirmarCambio" prefHeight="41.0" prefWidth="162.0" text="Hacer Cliente Preferencial" />
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>
